@@ -431,14 +431,18 @@ main > #fit {background:white}
 #care .care-carousel > .btn[hidden] {display:none}
 #care .care-prev {left:0;transform:translate(-50%,-50%)}
 #care .care-next {right:0;transform:translate(50%,-50%)}
-@media(max-width:767px){
-  #care .care-carousel > .btn {width:32px;height:32px;min-height:32px}
-}
 @media(max-width:1199px){
   #care .grid {grid-auto-columns:calc((100% - 16px) / 2)}
 }
 @media(max-width:850px){
   #care .grid {grid-auto-columns:100%}
+}
+@media(max-width:767px){
+  #care .care-carousel > .btn {display:none}
+  #care .grid {
+    gap:12px;
+    grid-auto-columns:calc((100% - 12px) / 1.2);
+  }
 }
 #care .tile {
   display:grid;
