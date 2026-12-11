@@ -90,12 +90,11 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 }
 .range-items img {
   position:absolute;
-  inset:50% 0 auto;
+  inset:0 auto auto 0;
   width:100%;
   height:var(--card-image-height);
   object-fit:cover;
   object-position:center;
-  transform:translateY(-50%);
 }
 #care .product-photo {position:relative;overflow:hidden;border-radius:8px;margin-bottom:12px}
 #care .product-photo img {display:block;margin:0}
