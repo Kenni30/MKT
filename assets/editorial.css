@@ -65,7 +65,8 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 .range-tags span,.range-note {background:#fff5f0;color:#514b49}
 .range-tags span {padding:.3em .65em;border-radius:6px;font-size:.88em}
 .reverse .range-tags span {background:#f1f2f2}
-.range-note {margin:1em 0}
+.range-note {margin:1em 0;color:#951151;background:#fff6f1;font-weight:600;line-height:1.24;gap:1em;padding:.85em 1em}
+.range-note svg {width:2.2em;height:auto}
 .range-items {display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:clamp(5px,.8vw,14px)}
 .range-items a {display:flex;flex-direction:column;text-decoration:none;text-align:center;gap:8px}
 .range-items a > div {position:relative;background:#f1f2f2;border-radius:7px;overflow:hidden}
