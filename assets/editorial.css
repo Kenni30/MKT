@@ -87,3 +87,60 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
  .range-copy {width:100%}
  .range-head br {display:none}
 }
+
+#products .shelffoot {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  padding:clamp(16px,2.4vw,32px);
+  background:#f1f2f2;
+  border-radius:14px;
+}
+#products .shelffoot p {max-width:60ch;margin:0;font-size:16px}
+#products .shelffoot .btn {flex:none}
+
+main > #why,main > #compression {
+  width:min(calc(100% - 2 * var(--content-gutter)),1360px);
+  margin-inline:auto;
+  padding-inline:0;
+  --content-gutter:40px;
+}
+main > #compression {background:white}
+#compression .diagram {
+  display:grid;
+  place-items:center;
+  border-radius:16px;
+  overflow:hidden;
+  background:#eedfd9;
+}
+#compression .diagram img {
+  width:min(100%,1000px);
+  height:auto;
+  max-height:none;
+  mask-image:linear-gradient(to bottom,transparent,#000 8%,#000 94%,transparent),
+             linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);
+  mask-composite:intersect;
+}
+.compression-copy {padding-top:clamp(24px,3vw,40px)}
+.compression-copy > p {max-width:76ch}
+.compression-benefits {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+  padding:0;
+  margin:16px 0 24px;
+  list-style:none;
+}
+.compression-benefits li {padding:16px;border-radius:12px;background:#f1f2f2;font-size:15px}
+.compression-benefits svg {display:block;width:24px;margin-bottom:8px;color:var(--berry)}
+#compression .compression-cta {text-align:left}
+
+@media(max-width:1199px){
+  main > #why,main > #compression {--content-gutter:24px}
+}
+@media(max-width:767px){
+  main > #why,main > #compression {--content-gutter:16px}
+  #products .shelffoot {align-items:stretch;flex-direction:column}
+  .compression-benefits {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
