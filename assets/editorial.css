@@ -311,3 +311,32 @@ main > #micro {background:white}
 #micro .micro-photo {background:var(--snow)}
 #micro .why-copy,#micro .why-points {align-self:center}
 #micro .why-points > ul li:last-child {border-bottom:0}
+
+#lifestyle .lifegrid article {
+  border:0;
+  border-radius:12px;
+  overflow:hidden;
+  background:#f1f2f2;
+  transition:transform 200ms ease,box-shadow 200ms ease;
+}
+#lifestyle .lifegrid img {border-radius:0}
+#lifestyle .lifecontent {padding:clamp(14px,1.5vw,22px)}
+#lifestyle .life-link.btn {
+  align-self:flex-start;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  margin-top:auto;
+  padding:10px 12px;
+  text-align:center;
+  text-decoration:none;
+  font-size:14px;
+}
+#lifestyle .lifecontent p {margin-bottom:16px}
+#lifestyle .life-link.btn:focus-visible {outline-offset:-3px;outline-color:white}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  #lifestyle .lifegrid article:hover {
+    transform:translateY(-4px);
+    box-shadow:0 6px 16px rgb(49 41 42 / 12%);
+  }
+}
