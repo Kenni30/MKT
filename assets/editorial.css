@@ -309,5 +309,5 @@ main > :is(#why,#micro) .why-copy h2 {
 
 main > #micro {background:white}
 #micro .micro-photo {background:var(--snow)}
-#micro .why-points {text-align:center}
+#micro .why-copy,#micro .why-points {align-self:center}
 #micro .why-points > ul li:last-child {border-bottom:0}
