@@ -212,7 +212,14 @@ main > section h2,
 main > #products .range-head h2,
 main > #compression h2 {
   font-size:clamp(30px,3.8vw,54px);
+}
+main > section h2,
+main > #products .range-head h2,
+main > #compression h2,
+main > #why .why-copy h2,
+main > #fit .fit-layout h2 {
   font-weight:600;
+  font-synthesis:none;
 }
 main > #why .why-copy h2 {
   font-size:clamp(24px,2.4vw,36px);
