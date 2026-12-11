@@ -51,7 +51,7 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 .range-head svg,.range-note svg {width:2.2em;flex:none}
 .range-head svg {height:auto;color:#0086bb}
 .range-rule {display:flex;align-items:center;color:#931158;margin:clamp(24px,3vw,48px) 0}
-.range-rule:after {content:"";flex:1;height:2px;background:linear-gradient(to right,currentColor,#fff)}
+.range-rule:after {content:"";flex:1;height:2px;background:linear-gradient(to right,#dedede,#fff)}
 .range-rule i {width:clamp(34px,3.6vw,60px);aspect-ratio:1;border:2px solid;border-radius:50%;display:grid;place-items:center}
 .range-rule svg {width:58%;height:auto}
 .range-head svg path,.range-rule svg path,.range-note svg path {vector-effect:non-scaling-stroke;stroke-width:1.75px}
