@@ -340,3 +340,58 @@ main > #micro {background:white}
     box-shadow:0 6px 16px rgb(49 41 42 / 12%);
   }
 }
+
+#fit .fit-heading h2 {font-size:clamp(30px,3.8vw,54px);font-weight:600}
+.fit-measurement {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-areas:"photo steps" "tip action";
+  gap:16px clamp(20px,3vw,40px);
+}
+.fit-measurement .fit-visual {
+  grid-area:photo;
+  position:relative;
+  min-height:240px;
+  overflow:hidden;
+  border-radius:12px;
+}
+#fit .fit-measurement .fit-photo {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  max-height:none;
+  object-fit:cover;
+  margin:0;
+}
+.fit-measurement .compression-benefits {
+  grid-area:steps;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  margin:0;
+}
+.fit-measurement article {padding:16px;border-radius:12px;background:#f1f2f2}
+.fit-measurement article h3 {font-size:clamp(16px,1.45vw,22px);margin-bottom:8px}
+.fit-measurement article p {font-size:15px;margin:0}
+#fit .fit-measurement .fit-tip {
+  grid-area:tip;
+  margin:0;
+  padding:14px 16px;
+  border:0;
+  border-radius:8px;
+  background:linear-gradient(to right,#fde5f1,#fff);
+  color:#951151;
+}
+#fit .fit-measurement .fit-cta {
+  grid-area:action;
+  justify-self:start;
+  align-self:start;
+  width:auto;
+  margin:0;
+}
+@media(max-width:767px){
+  .fit-measurement {
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:"photo" "tip" "steps" "action";
+  }
+  .fit-measurement .fit-visual {min-height:0;aspect-ratio:4/3}
+}
