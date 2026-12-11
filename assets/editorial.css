@@ -207,3 +207,14 @@ main > #why {
   main > #why {grid-template-columns:1fr}
   .why-photo {min-height:0;aspect-ratio:4/3}
 }
+
+main > section h2,
+main > #products .range-head h2,
+main > #compression h2 {
+  font-size:clamp(30px,3.8vw,54px);
+  font-weight:600;
+}
+main > #why .why-copy h2 {
+  font-size:clamp(24px,2.4vw,36px);
+  line-height:1.16;
+}
