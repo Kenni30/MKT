@@ -274,3 +274,35 @@ main > #why .why-copy h2 {
   .range-items .range-catalog,.range-catalog-arrow {transition:none}
   .range-catalog:is(:hover,:focus-visible) .range-catalog-arrow {transform:none}
 }
+
+#compression .diagram {
+  grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);
+  align-items:center;
+}
+#compression .diagram h2 {
+  width:100%;
+  margin:0;
+  padding:clamp(18px,3vw,44px);
+  padding-right:0;
+  font-size:clamp(23px,3vw,44px);
+  text-wrap:balance;
+}
+#compression .compression-copy {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(20px,4vw,56px);
+}
+.compression-summary > p {color:var(--berry);font-weight:600}
+#compression .compression-benefits {grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:0}
+.compression-number {
+  display:block;
+  color:var(--berry);
+  font-size:clamp(28px,3vw,42px);
+  font-weight:600;
+  line-height:1;
+  margin-bottom:10px;
+}
+@media(max-width:767px){
+  #compression .diagram,#compression .compression-copy {grid-template-columns:1fr}
+  #compression .diagram h2 {padding:20px 20px 4px}
+}
