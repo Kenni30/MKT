@@ -309,4 +309,3 @@ main > :is(#why,#micro) .why-copy h2 {
 
 main > #micro {background:white}
 #micro .micro-photo {background:var(--snow)}
-#micro .micro-photo img {object-fit:contain}
