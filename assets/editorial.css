@@ -70,6 +70,8 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 .range-items:has(> a:only-child) {grid-template-columns:repeat(2,minmax(0,1fr))}
 .range-items a {
   --card-action-height:44px;
+  --card-image-height:clamp(100px,12vw,210px);
+  min-height:var(--card-image-height);
   position:relative;
   display:block;
   overflow:hidden;
@@ -84,9 +86,10 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
   background:#f1f2f2;
   border-radius:inherit;
   overflow:hidden;
-  transition:transform 240ms ease;
+  height:var(--card-image-height);
+  transition:height 240ms ease;
 }
-.range-items img {width:100%;height:clamp(100px,12vw,210px);object-fit:cover}
+.range-items img {width:100%;height:100%;object-fit:cover;object-position:center}
 #care .product-photo {position:relative;overflow:hidden;border-radius:8px;margin-bottom:12px}
 #care .product-photo img {display:block;margin:0}
 .range-items strong,#care .product-photo h3 {
@@ -107,13 +110,13 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
   font-size:clamp(12px,1.1vw,16px);
   font-weight:600;
 }
-.range-items a:focus-visible > div {transform:translateY(calc(-1 * var(--card-action-height)))}
+.range-items a:focus-visible > div {height:calc(var(--card-image-height) - var(--card-action-height))}
 @media (hover:hover) {
-  .range-items a:hover > div {transform:translateY(calc(-1 * var(--card-action-height)))}
+  .range-items a:hover > div {height:calc(var(--card-image-height) - var(--card-action-height))}
 }
 @media (hover:none) {
   .range-items a > span {position:static}
-  .range-items a:focus-visible > div {transform:none}
+  .range-items a:focus-visible > div {height:var(--card-image-height)}
 }
 @media (prefers-reduced-motion:reduce) {
   .range-items a > div {transition:none}
