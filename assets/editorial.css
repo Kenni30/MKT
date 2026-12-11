@@ -128,7 +128,7 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 }
 
 
-main > #why,main > #compression {
+main > #why,main > #micro,main > #compression {
   width:min(calc(100% - 2 * var(--content-gutter)),1360px);
   margin-inline:auto;
   padding-inline:0;
@@ -165,20 +165,20 @@ main > #compression {background:white}
 #compression .compression-cta {text-align:left}
 
 @media(max-width:1199px){
-  main > #why,main > #compression {--content-gutter:24px}
+  main > #why,main > #micro,main > #compression {--content-gutter:24px}
 }
 @media(max-width:767px){
-  main > #why,main > #compression {--content-gutter:16px}
+  main > #why,main > #micro,main > #compression {--content-gutter:16px}
   .compression-benefits {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
-main > #why {
+main > :is(#why,#micro) {
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
   gap:clamp(16px,2.4vw,36px);
 }
-#why .why-copy h2 {font-size:clamp(26px,3vw,44px);text-wrap:balance}
-#why .why-copy p,#why .why-points p {font-size:15px;line-height:1.55}
+#why .why-copy h2,#micro .why-copy h2 {font-size:clamp(26px,3vw,44px);text-wrap:balance}
+:is(#why,#micro) .why-copy p,:is(#why,#micro) .why-points p {font-size:15px;line-height:1.55}
 .why-photo {position:relative;min-height:240px;border-radius:12px;overflow:hidden}
 .why-photo img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .why-points {align-self:center}
@@ -191,7 +191,7 @@ main > #why {
 #why .risk-details summary.btn {color:white;display:list-item;cursor:pointer;padding:12px 16px}
 #why .why-points .riskgrid {grid-template-columns:1fr}
 @media(max-width:767px){
-  main > #why {grid-template-columns:1fr}
+  main > :is(#why,#micro) {grid-template-columns:1fr}
   .why-photo {min-height:0;aspect-ratio:4/3}
 }
 
@@ -203,12 +203,12 @@ main > #compression h2 {
 main > section h2,
 main > #products .range-head h2,
 main > #compression h2,
-main > #why .why-copy h2,
+main > #why .why-copy h2,#micro .why-copy h2,
 main > #fit .fit-layout h2 {
   font-weight:600;
   font-synthesis:none;
 }
-main > #why .why-copy h2 {
+main > :is(#why,#micro) .why-copy h2 {
   font-size:clamp(24px,2.4vw,36px);
   line-height:1.16;
 }
@@ -306,3 +306,7 @@ main > #why .why-copy h2 {
   #compression .diagram,#compression .compression-copy {grid-template-columns:1fr}
   #compression .diagram h2 {padding:20px 20px 4px}
 }
+
+main > #micro {background:white}
+#micro .micro-photo {background:var(--snow)}
+#micro .micro-photo img {object-fit:contain}
