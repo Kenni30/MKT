@@ -466,8 +466,10 @@ main > #fit {background:white}
 #care .care-content {display:flex;flex-direction:column;flex:1;padding:14px;min-width:0}
 #care .care-content h3 {min-height:0;font-size:17px;font-weight:600}
 #care .care-content p {font-size:14px}
+#care .tile .care-content p:last-of-type {margin-bottom:8px}
 #care .tile .care-content .btn {
   align-self:flex-start;
+  margin-top:0;
   width:auto;
   padding:8px 14px;
   background:var(--berry);
