@@ -70,8 +70,15 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 .range-items a {display:flex;flex-direction:column;text-decoration:none;text-align:center;gap:8px}
 .range-items a > div {position:relative;background:#f1f2f2;border-radius:7px;overflow:hidden}
 .range-items img {width:100%;height:clamp(100px,12vw,210px);object-fit:contain;mix-blend-mode:multiply}
-.range-items strong {position:absolute;inset:0 0 auto;background:#ffffffe0;color:#272323;font-size:clamp(13px,1.3vw,19px);font-weight:600}
-.range-items a:only-child strong {inset:auto 0 0}
+#care .product-photo {position:relative;overflow:hidden;border-radius:8px;margin-bottom:12px}
+#care .product-photo img {display:block;margin:0}
+.range-items strong,#care .product-photo h3 {
+  position:absolute;inset:0;display:grid;place-items:center;
+  margin:0;padding:6px;min-height:0;text-align:center;
+  background:rgb(0 0 0 / 30%);color:white;
+  font-size:clamp(13px,1.3vw,19px);font-weight:600;line-height:1.2;
+  text-shadow:0 1px 3px rgb(0 0 0 / 55%);pointer-events:none;
+}
 .range-items a > span {display:grid;place-items:center;flex:1;min-height:44px;background:#901054;color:white;border-radius:6px;padding:4px;font-size:clamp(12px,1.1vw,16px);font-weight:600}
 .range-items a:hover > span {background:#700b41}
 @media(max-width:767px){
