@@ -481,3 +481,35 @@ main > #fit {background:white}
   background:var(--berry);
   font-size:14px;
 }
+
+.mobile-break {display:none}
+@media(min-width:1200px){
+  #care .grid {gap:22px;grid-auto-columns:calc((100% - 44px) / 3)}
+}
+@media(min-width:768px) and (max-width:1199px){
+  #care .grid {gap:20px;grid-auto-columns:max(280px,calc((100% - 40px) / 3))}
+}
+@media(max-width:767px){
+  #products .range-head > span {margin-inline-start:0;text-align:left}
+  #products .range-head svg {order:-1}
+  .mobile-break {display:inline}
+  .wide-break {display:none}
+  #compression .compression-intro {text-wrap:balance;letter-spacing:-.035em}
+  main > section[id] p:not(.compression-intro):not(.care-disclaimer):not([style]),
+  main .compression-benefits li {font-size:14px;line-height:1.45}
+  #fit .fit-measurement .compression-benefits {
+    grid-template-columns:none;
+    grid-auto-flow:column;
+    grid-auto-columns:calc((100% - 12px) / 1.2);
+    min-width:0;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+  }
+  #fit .fit-measurement article {scroll-snap-align:start}
+  #care .tile {grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  #care .product-photo {aspect-ratio:1;width:100%}
+}
+@media(prefers-reduced-motion:no-preference){
+  .section-enter {animation:mkt-appear 420ms ease-out both}
+  @keyframes mkt-appear {from {opacity:0;transform:translateY(12px)} to {opacity:1;transform:none}}
+}
