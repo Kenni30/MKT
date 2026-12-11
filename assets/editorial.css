@@ -334,7 +334,7 @@ main > #micro {background:white}
 #lifestyle .lifecontent p {margin-bottom:16px}
 #lifestyle .life-link.btn:focus-visible {outline-offset:-3px;outline-color:white}
 @media (hover:hover) and (prefers-reduced-motion:no-preference) {
-  #lifestyle .lifegrid article:hover {
+  #lifestyle .lifegrid article:hover,#care .tile:hover {
     transform:translateY(-4px);
     box-shadow:0 6px 16px rgb(49 41 42 / 12%);
   }
@@ -397,14 +397,32 @@ main > #micro {background:white}
 
 
 main > #fit {background:white}
-#care .grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr))}
+#care .grid {
+  position:relative;
+  grid-template-columns:none;
+  grid-auto-flow:column;
+  grid-auto-columns:calc((100% - 16px) / 2);
+  gap:16px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  padding:8px 0 16px;
+}
+.care-controls:not([hidden]) {display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
+.care-controls .btn:disabled {opacity:.45}
+@media(max-width:900px){
+  #care .grid {grid-auto-columns:100%}
+}
 #care .tile {
+  display:grid;
+  grid-template-columns:minmax(0,35%) minmax(0,1fr);
+  scroll-snap-align:start;
+  transition:transform 200ms ease,box-shadow 200ms ease;
   padding:0;
   overflow:hidden;
   border-radius:12px;
   background:#f1f2f2;
 }
-#care .product-photo {margin:0;border-radius:0}
+#care .product-photo {display:grid;place-items:center;margin:0;border-radius:0;background:#f5f3f5}
 #care .tile .product-photo img {
   width:100%;
   height:clamp(124px,12vw,166px);
