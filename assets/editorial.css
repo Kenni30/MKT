@@ -53,7 +53,8 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 .range-rule {display:flex;align-items:center;color:#931158;margin:clamp(24px,3vw,48px) 0}
 .range-rule:after {content:"";flex:1;border-top:2px solid}
 .range-rule i {width:clamp(34px,3.6vw,60px);aspect-ratio:1;border:2px solid;border-radius:50%;display:grid;place-items:center}
-.range-rule svg {width:58%}
+.range-rule svg {width:58%;height:auto}
+.range-rule svg path,.range-note svg path {vector-effect:non-scaling-stroke;stroke-width:1.75px}
 #products .range-row > img {width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px}
 .range-row.reverse > img {grid-column:2;grid-row:1}
 .range-row.reverse .range-copy {grid-column:1;grid-row:1}
@@ -63,7 +64,7 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 .range-copy p {font-size:inherit;line-height:inherit;margin:0 0 .6em}
 .range-tags {display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1.15em}
 .range-tags span {background:#f1f2f2;color:#514b49;padding:.3em .65em;border-radius:6px;font-size:.88em}
-.range-note {margin:1em 0;color:#951151;background:#fff6f1;font-weight:600;line-height:1.24;gap:1em;padding:.85em 1em}
+.range-note {margin:1em 0;color:#951151;background:#fff6f1;font-size:clamp(14px,1.15vw,16px);font-weight:400;line-height:1.4;gap:1em;padding:.85em 1em}
 .range-note svg {width:2.2em;height:auto}
 .range-items {display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:clamp(5px,.8vw,14px)}
 .range-items a {display:flex;flex-direction:column;text-decoration:none;text-align:center;gap:8px}
