@@ -267,7 +267,7 @@ main > #why .why-copy h2 {
   line-height:1.2;
   transition:background-color 200ms ease;
 }
-.range-catalog-arrow {font-size:1.55em;transition:transform 200ms ease}
+.range-catalog-arrow {width:1.55em;height:1.55em;transition:transform 200ms ease}
 .range-catalog:is(:hover,:focus-visible) {background-color:#700b41}
 .range-catalog:is(:hover,:focus-visible) .range-catalog-arrow {transform:translate(3px,-3px)}
 @media (prefers-reduced-motion:reduce) {
