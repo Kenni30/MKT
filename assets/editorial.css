@@ -406,8 +406,10 @@ main > #fit {background:white}
   gap:16px;
   overflow-x:auto;
   scroll-snap-type:x mandatory;
+  scrollbar-width:none;
   padding:8px 0;
 }
+#care .grid::-webkit-scrollbar {display:none}
 #care .care-carousel {position:relative}
 #care .care-carousel > .btn {
   position:absolute;
