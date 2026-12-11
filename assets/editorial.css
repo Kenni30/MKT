@@ -292,7 +292,7 @@ main > :is(#why,#micro) .why-copy h2 {
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:16px clamp(20px,4vw,56px);
 }
-.compression-intro {grid-column:1 / -1;margin:0;color:var(--berry);font-weight:600}
+.compression-intro {grid-column:1 / -1;margin:0;color:#000;font-size:clamp(20px,2.1vw,28px);font-weight:600}
 #compression .compression-benefits {grid-template-columns:repeat(2,minmax(0,1fr));margin:0}
 .compression-number {
   display:block;
