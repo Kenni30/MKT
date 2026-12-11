@@ -184,3 +184,26 @@ main > #compression {background:white}
   #products .shelffoot {align-items:stretch;flex-direction:column}
   .compression-benefits {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+main > #why {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(16px,2.4vw,36px);
+}
+#why .why-copy h2 {font-size:clamp(26px,3vw,44px);text-wrap:balance}
+#why .why-copy p,#why .why-points p {font-size:15px;line-height:1.55}
+.why-photo {position:relative;min-height:240px;border-radius:12px;overflow:hidden}
+.why-photo img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.why-points {align-self:center}
+.why-points > ul {list-style:none;padding:0;margin:0}
+.why-points > ul li {padding:14px 0;border-bottom:1px solid var(--line)}
+.why-points > ul li:first-child {padding-top:0}
+.why-points h3 {font-size:clamp(17px,1.7vw,23px);margin-bottom:6px}
+.why-points > ul p {margin:0;color:var(--muted)}
+#why .why-points .risk-details {border:0;padding:0}
+#why .risk-details summary.btn {color:white;display:list-item;cursor:pointer;padding:12px 16px}
+#why .why-points .riskgrid {grid-template-columns:1fr}
+@media(max-width:767px){
+  main > #why {grid-template-columns:1fr}
+  .why-photo {min-height:0;aspect-ratio:4/3}
+}
