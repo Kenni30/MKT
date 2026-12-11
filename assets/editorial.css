@@ -133,7 +133,8 @@ main > #why,main > #micro,main > #compression {
   padding-inline:0;
   --content-gutter:40px;
 }
-main > #compression {background:white}
+main > #products:has(+ #compression) {padding-bottom:clamp(24px,3vw,42px)}
+main > #compression {background:white;border-top:0}
 #compression .diagram {
   display:grid;
   place-items:center;
