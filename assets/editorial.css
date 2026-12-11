@@ -88,14 +88,7 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
   height:var(--card-image-height);
   transition:height 240ms ease;
 }
-.range-items img {
-  position:absolute;
-  inset:0 auto auto 0;
-  width:100%;
-  height:var(--card-image-height);
-  object-fit:cover;
-  object-position:center;
-}
+.range-items img {width:100%;height:100%;object-fit:cover;object-position:center}
 #care .product-photo {position:relative;overflow:hidden;border-radius:8px;margin-bottom:12px}
 #care .product-photo img {display:block;margin:0}
 .range-items strong,#care .product-photo h3 {
