@@ -402,20 +402,23 @@ main > #fit {background:white}
   position:relative;
   grid-template-columns:none;
   grid-auto-flow:column;
-  grid-auto-columns:calc((100% - 16px) / 2);
+  grid-auto-columns:calc((100% - 32px) / 3);
   gap:16px;
   overflow-x:auto;
   scroll-snap-type:x mandatory;
   padding:8px 0 16px;
 }
-.care-controls:not([hidden]) {display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
-.care-controls .btn:disabled {opacity:.45}
-@media(max-width:900px){
+#care .care-carousel {display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+#care .care-carousel > .btn {padding:8px;width:44px;font-size:20px;line-height:1}
+@media(max-width:1199px){
+  #care .grid {grid-auto-columns:calc((100% - 16px) / 2)}
+}
+@media(max-width:850px){
   #care .grid {grid-auto-columns:100%}
 }
 #care .tile {
   display:grid;
-  grid-template-columns:minmax(0,35%) minmax(0,1fr);
+  grid-template-columns:minmax(0,43%) minmax(0,1fr);
   scroll-snap-align:start;
   transition:transform 200ms ease,box-shadow 200ms ease;
   padding:0;
@@ -426,8 +429,8 @@ main > #fit {background:white}
 #care .product-photo {display:grid;place-items:center;margin:0;border-radius:0;background:#f5f3f5}
 #care .tile .product-photo img {
   width:100%;
-  height:clamp(124px,12vw,166px);
-  aspect-ratio:auto;
+  height:auto;
+  aspect-ratio:1;
   object-fit:contain;
   margin:0;
   border-radius:0;
