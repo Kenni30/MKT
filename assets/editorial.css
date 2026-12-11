@@ -54,7 +54,7 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 .range-rule:after {content:"";flex:1;border-top:2px solid}
 .range-rule i {width:clamp(34px,3.6vw,60px);aspect-ratio:1;border:2px solid;border-radius:50%;display:grid;place-items:center}
 .range-rule svg {width:58%;height:auto}
-.range-rule svg path,.range-note svg path {vector-effect:non-scaling-stroke;stroke-width:1.75px}
+.range-head svg path,.range-rule svg path,.range-note svg path {vector-effect:non-scaling-stroke;stroke-width:1.75px}
 #products .range-row > img {width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px}
 .range-row.reverse > img {grid-column:2;grid-row:1}
 .range-row.reverse .range-copy {grid-column:1;grid-row:1}
