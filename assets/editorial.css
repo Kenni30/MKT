@@ -548,3 +548,9 @@ main > #fit {background:white}
     padding:13px 22px;
   }
 }
+
+/* Keep each photograph's reserved frame visible until the request finishes. */
+main img:not(.image-settled) {
+  background-color:#f1f2f2 !important;
+  color:transparent;
+}
