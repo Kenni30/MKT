@@ -308,7 +308,19 @@ main > :is(#why,#micro) .why-copy h2 {
 }
 
 main > #micro {background:white}
-#micro .micro-photo {background:var(--snow)}
+#micro .micro-photo {align-self:stretch;background:var(--snow)}
+#micro .micro-photo::after {
+  content:"";
+  position:absolute;
+  top:8%;
+  right:5%;
+  width:min(48%, 240px);
+  aspect-ratio:1;
+  border:2px solid white;
+  border-radius:50%;
+  background:white url("microfiber-detail.webp") center / cover;
+  pointer-events:none;
+}
 #micro .why-copy,#micro .why-points {align-self:center}
 #micro .why-points > ul li:last-child {border-bottom:0}
 
@@ -319,7 +331,7 @@ main > #micro {background:white}
   background:#f1f2f2;
   transition:transform 200ms ease,box-shadow 200ms ease;
 }
-#lifestyle .lifegrid img {border-radius:0}
+#lifestyle .lifegrid img {border-radius:12px}
 #lifestyle .lifecontent {padding:clamp(14px,1.5vw,22px)}
 #lifestyle .life-link.btn {
   align-self:flex-start;
@@ -453,7 +465,7 @@ main > #fit {background:white}
   padding:0;
   overflow:hidden;
   border-radius:12px;
-  --care-card-bg:#f1f2f2;
+  --care-card-bg:#eedfd9;
   background:var(--care-card-bg);
 }
 #care .product-photo {position:relative;margin:0;border-radius:12px;background:var(--care-card-bg)}
@@ -462,14 +474,18 @@ main > #fit {background:white}
   inset:0;
   width:100%;
   height:100%;
-  object-fit:cover;
-  border:2px solid var(--care-card-bg);
+  filter:drop-shadow(0 3px 4px rgba(67,43,33,.14));
+  object-fit:contain;
+  box-sizing:border-box;
+  padding:12px;
+  background:transparent;
+  border:0;
   margin:0;
   border-radius:12px;
 }
 #care #care-disclaimer {margin:4px 0 0;font-size:12px;color:var(--muted)}
 #care .care-content sup a {color:var(--berry);text-decoration:none}
-#care .care-content {display:flex;flex-direction:column;flex:1;padding:14px;min-width:0}
+#care .care-content {display:flex;flex-direction:column;align-items:flex-start;text-align:left;justify-content:center;flex:1;padding:14px;min-width:0}
 #care .care-content h3 {min-height:0;font-size:17px;font-weight:600}
 #care .care-content p {font-size:14px}
 #care .tile .care-content p:last-of-type {margin-bottom:10px}
@@ -477,7 +493,8 @@ main > #fit {background:white}
   align-self:flex-start;
   margin-top:0;
   width:auto;
-  padding:8px 14px;
+  min-height:38px;
+  padding:6px 12px;
   background:var(--berry);
   font-size:14px;
 }
