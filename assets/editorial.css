@@ -14,8 +14,8 @@ main > section:not(.hero):not(#products) {padding-block:clamp(24px,3vw,42px)}
 main :is(h2,h3),#products .edition h3 {color:var(--ink);font-family:inherit;font-weight:500;letter-spacing:-.04em}
 main section[id] > h2 {max-width:24ch;font-size:clamp(32px,3.8vw,56px);line-height:1.08;text-wrap:balance;margin-bottom:28px}
 main .eyebrow,#products .edition .eyebrow {color:var(--muted);font-weight:500;letter-spacing:.1em}
-main .strip {background:var(--snow);color:var(--ink);border-bottom:1px solid var(--line)}
-main .strip svg {color:var(--berry)}
+main .strip {background:var(--berry);color:#fff;border-bottom:1px solid var(--berry)}
+main .strip svg {color:inherit}
 #products .collection {background:white;border:0;border-top:1px solid var(--line);border-radius:0;padding-top:clamp(20px,3vw,44px);gap:clamp(20px,4vw,60px);margin-bottom:clamp(36px,5vw,72px)}
 #products .edition {color:var(--ink);background:white}
 #products .edition img {aspect-ratio:1.85;border-radius:10px}
