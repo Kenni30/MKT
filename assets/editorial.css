@@ -466,9 +466,9 @@ main > #fit {background:white}
   overflow:hidden;
   border-radius:12px;
   --care-card-bg:#eedfd9;
-  background:var(--care-card-bg);
+  background:var(--care-card-bg) url("care-waves.svg") center / 100% 100% no-repeat;
 }
-#care .product-photo {position:relative;margin:0;border-radius:12px;background:var(--care-card-bg)}
+#care .product-photo {position:relative;margin:0;border-radius:12px;background:transparent}
 #care .tile .product-photo img {
   position:absolute;
   inset:0;
@@ -486,7 +486,7 @@ main > #fit {background:white}
 #care #care-disclaimer {margin:4px 0 0;font-size:12px;color:var(--muted)}
 #care .care-content sup a {color:var(--berry);text-decoration:none}
 #care .care-content {display:flex;flex-direction:column;align-items:flex-start;text-align:left;justify-content:center;flex:1;padding:14px;min-width:0}
-#care .care-content h3 {min-height:0;font-size:17px;font-weight:600}
+#care .care-content h3 {color:var(--berry);min-height:0;font-size:17px;font-weight:600}
 #care .care-content p {font-size:14px}
 #care .tile .care-content p:last-of-type {margin-bottom:10px}
 #care .tile .care-content .btn {

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2=".2" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="white" stop-opacity=".04"/>
+      <stop offset=".68" stop-color="white" stop-opacity=".14"/>
+      <stop offset="1" stop-color="white" stop-opacity=".56"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#silk)" d="M-20 240C110 164 160 325 325 257S535 156 660 4V53C510 228 412 242 308 281S91 203-20 296Z"/>
+  <path fill="url(#silk)" opacity=".67" d="M-20 295C99 199 186 287 291 286S519 229 660 147V169C489 284 402 310 282 300S83 239-20 323Z"/>
+</svg>
