@@ -194,7 +194,6 @@ main > #why,  main > #compression { padding: 32px 22px; }
 }
 section.hero.hero-panorama { display: block !important; grid-template-columns: none !important; position: relative !important; width: 100% !important; padding: 0px !important; margin: 0px !important; height: auto !important; min-height: 0px !important; max-height: none !important; overflow: hidden !important; background: none !important; }
 section.hero.hero-panorama > picture > img { display: block !important; width: 100% !important; height: auto !important; min-height: 0px !important; max-height: none !important; object-fit: contain !important; object-position: center center !important; margin: 0px !important; }
-section.hero.hero-panorama > a.hero-click { position: absolute !important; display: block !important; left: 6.4% !important; top: 67.5% !important; width: 34.3% !important; height: 10% !important; z-index: 5 !important; cursor: pointer !important; }
 main { max-width: none; }
 main > section:not(.hero), main > footer, .strip { padding-inline: max(40px, 50% - 680px); }
 #products .collection:nth-child(2) .edition { grid-area: 1 / 2; }
