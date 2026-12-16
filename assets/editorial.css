@@ -4,6 +4,7 @@
 @font-face {font-family:Montserrat;src:url('montserrat-600.woff') format('woff');font-weight:600;font-display:swap}
 :root {
   --berry: #880464;
+  --offer-background: linear-gradient(115deg,#f5e8f1,#faf6f2);
   --ink: #31292a;
   --muted: #685c5c;
   --snow: #faf8f6;
@@ -69,8 +70,8 @@ main :focus-visible {outline:3px solid var(--berry);outline-offset:3px}
 .range-copy p {font-size:inherit;line-height:inherit;margin:0 0 .6em}
 .range-tags {display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1.15em}
 .range-tags span {background:#f1f2f2;color:#514b49;padding:.3em .65em;border-radius:6px;font-size:.88em}
-.range-note {margin:1em 0 2em;color:var(--berry);background:linear-gradient(to right,#f5e1ef,#fff);font-size:clamp(14px,1.15vw,16px);font-weight:400;line-height:1.4;gap:1em;padding:.85em 1em}
-.range-note svg {width:2.2em;height:auto}
+.range-note {margin:2em 0;color:#000;background:var(--offer-background);font-size:clamp(14px,1.15vw,16px);font-weight:400;line-height:1.4;gap:1em;padding:.85em 1em}
+.range-note svg {width:2.2em;height:auto;color:var(--berry)}
 .range-items {display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:clamp(5px,.8vw,14px)}
 .range-items a {
   --card-action-height:44px;
@@ -354,6 +355,9 @@ main > #micro {background:white}
 }
 
 #fit .fit-heading h2 {font-size:clamp(30px,3.8vw,54px);font-weight:600}
+@media (max-width:767px) {
+  #fit .fit-heading h2 {max-width:none;font-size:clamp(20px,6.6vw,32px)}
+}
 .fit-measurement {
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -582,4 +586,25 @@ main img:not(.image-settled) {
   .hero-mobile-copy h1 {margin:0;color:var(--berry);font:600 clamp(28px,6vw,38px)/1.08 Montserrat,Arial,sans-serif;letter-spacing:-.035em}
   .hero-mobile-copy .btn {display:inline-flex;align-items:center;padding:10px 16px;text-decoration:none}
   .hero-mobile-copy small {font-size:13px;line-height:1.4;color:var(--muted)}
+}
+
+.offer-panel {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:clamp(24px,4vw,60px);padding:clamp(20px,3vw,44px);border-radius:16px;background:var(--offer-background)}
+.offer-deal {display:grid;align-content:start;justify-items:start;gap:12px}
+.offer-panel p,.offer-benefits h3 {margin:0}
+.offer-label {color:var(--berry);font-weight:600}
+.offer-value {color:var(--berry);font-size:clamp(60px,7vw,100px);font-weight:600;line-height:1;letter-spacing:-.06em}
+.offer-condition {font-size:clamp(18px,2vw,26px);font-weight:500;line-height:1.25}
+.offer-deal .btn {margin-top:6px;max-width:100%;text-align:center}
+.offer-deal small {color:var(--muted);font-size:13px;line-height:1.5}
+.offer-details h2 {max-width:23ch;margin:0 0 16px;font-size:clamp(26px,3vw,44px);font-weight:600;line-height:1.08}
+.offer-benefits {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:0;margin:24px 0 0;list-style:none}
+.offer-benefits li {padding-top:12px;border-top:1px solid #d7c6d1}
+.offer-benefits svg {display:block;width:28px;height:28px;margin-bottom:10px;color:var(--berry);stroke-width:1.5}
+.offer-benefits h3 {color:var(--berry);font-size:18px;font-weight:600}
+.offer-benefits p {margin-top:8px;font-size:15px;line-height:1.45}
+@media (max-width:1199px) {
+  .offer-benefits {grid-template-columns:1fr}
+}
+@media (max-width:767px) {
+  .offer-panel {grid-template-columns:1fr}
 }
