@@ -551,9 +551,17 @@ main > #fit {background:white}
 }
 #season h2 {max-width:15ch;margin-bottom:16px;line-height:1.07;font-size:clamp(30px,3.8vw,54px)}
 .season-copy p {max-width:38ch;margin-bottom:24px}
-.season-banner picture {position:absolute;inset:0;z-index:-1}
-.season-banner picture::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,251,249,.9),rgba(255,251,249,.66) 40%,transparent 65%)}
-.season-banner img {width:100%;height:100%;object-fit:cover;object-position:77% center}
+.season-banner picture {position:absolute;inset:0;z-index:-1;background:#fffbf9}
+.season-banner picture::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fffbf9 21%,rgba(255,251,249,.8) 41%,transparent 65%)}
+.season-banner img {width:100%;height:100%;object-fit:cover;object-position:83% center}
+@media(min-width:768px){
+  .season-banner picture {container-type:size}
+  .season-banner img {
+    position:absolute;right:0;
+    width:min(100%,233.28125cqh); /* 1493 × 640 */
+    mask-image:linear-gradient(to right,transparent,#000 22%);
+  }
+}
 @media(max-width:767px){
   #season .season-banner {grid-template-columns:1fr;border-radius:16px}
   .season-copy {width:100%}
